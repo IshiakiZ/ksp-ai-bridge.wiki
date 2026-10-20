@@ -1,0 +1,15 @@
+**[KSP AI Bridge](Home)**
+
+* [The long description](The-long-description)
+* [Installing](Installing)
+* [A model on your own computer](A-model-on-your-own-computer)
+* [Voice edition](Voice-edition)
+* [Talking to the AI](Talking-to-the-AI)
+* [Tools and autopilots](Tools-and-autopilots)
+* [Describing a craft](Describing-a-craft)
+* [Structure and strain](Structure-and-strain)
+* [The air and the radio](The-air-and-the-radio)
+* [Jobs longer than one tool call](Jobs-longer-than-one-tool-call)
+* [What has been flown](What-has-been-flown)
+* [Limits](Limits)
+* [Developing](Developing)
