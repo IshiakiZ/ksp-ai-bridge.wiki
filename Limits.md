@@ -8,9 +8,18 @@
   pilot could put down for less.
 * **Landing a big upper stage on its engine.** With the stock Kerbal X in an 80 km orbit, `land` (aimed at the
   space centre, no `stage`) kept the whole upper stage, since it has landing legs, and planned to brake on its
-  engine from 942 m/s to a stop 2.5 km up; it hit the ground at 384 m/s (Windows, 2026-10-10). Why the braking
-  fell short (fuel, thrust in thick air, or the plan) was not looked into. With `stage: true` it dropped to the
-  capsule and landed under the parachute.
+  engine from 942 m/s to a stop 2.5 km up; it hit the ground at 384 m/s (Windows, 2026-10-10). With `stage: true` it
+  dropped to the capsule and landed under the parachute. Why (found 2026-10-18): the stage's engine is a Poodle, 250 kN
+  in a vacuum and 64 kN at sea level (its thrust goes with its Isp, 350 s and 90 s), under some 15 t; the braking was
+  planned on the thrust the engine had high up, and near the ground it gave about a quarter of it, too little even to
+  hold the stage up. Since then every braking decision (when to begin, how hard, whether the engine can land the craft
+  at all) is planned on the thrust the engines will have at the landing site's air pressure, never more than they give
+  now, while the throttle is still set on what they give now; where they could not hold the craft up there, the
+  landing ends at once, before the burn, saying so and what to do (come down under parachutes with `stage: true`, or
+  land where the air is thinner), and an entry with parachutes goes on under them. The re-entry's hand-over to the
+  engine counts on the same. On airless worlds nothing changes. Tried in the game (2026-10-18, Mac): the Kerbal X's
+  upper stage alone (15.2 t, the Poodle) put 20 km over the sea and told to land: refused at once, "the engines give
+  64.3 kN where the vessel would land (250 kN in a vacuum...)", 4.2 m/s² against the 9.8 that holding it up takes.
 * **Time warp on the ground** now always runs on rails. Before that was fixed, a long 4x physics warp
   tipped the Duna lander over where it stood.
 * **The voice edition** has been run on macOS and, since 2026-10-10, on Windows 11: its setup script

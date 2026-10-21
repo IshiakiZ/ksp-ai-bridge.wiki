@@ -11,7 +11,10 @@ Everything below was run in a real KSP 1.12.5 sandbox through the plugin's comma
   for 785 m/s. Flown again three times after later changes to the landing code, from the same save: 17 to
   23 m off each time. The first two of those spent far more fuel (878 and 1,118 m/s) because the de-orbit
   planner was choosing its burn by miss distance alone; it now weighs fuel as well, and the third flight
-  landed 18 m off for 802 m/s.
+  landed 18 m off for 802 m/s. Flown once more on 2026-10-18, after landings began to be planned on the thrust the
+  engines will have in the landing site's air: on the airless Mun nothing changed, 17 m off (4.9999, -55.0049)
+  for 802 m/s, the braking burn begun 21.8 km out at 577 m/s and the craft held 3 m from the spot 2.8 km up
+  before it came straight down.
 * **Atmospheric landing:** a capsule in a 78 km Kerbin orbit flew its own de-orbit burn, dropped its
   service module, held retrograde through re-entry, opened the parachute at 16 km and landed at 6.1 m/s.
 * **Aimed at the launch pad from orbit:** the same capsule, with the de-orbit burn timed from a prediction
@@ -45,10 +48,25 @@ Everything below was run in a real KSP 1.12.5 sandbox through the plugin's comma
   149 seconds later on 3.8 units of monopropellant, closing at under 0.1 m/s on the port's centre line.
   With the target left turning at 2.3 degrees a second it followed the port round and docked 1 cm off the
   line; at 17 degrees a second it declined and said why.
+* **Docking end to end** (2026-10-20): the docking test's two halves undocked in orbit; the half with the engine (and no RCS)
+  raised its apoapsis 8 km (6.7 m/s) and drifted half an orbit, to 26 km apart at 78.6 m/s. Asked as a player would: a
+  rendezvous (a 7.7 m/s phasing burn at its orbit's high point, met five orbits later 380 m off at 2.9 m/s), speeds matched
+  there (2.3 m/s: 478 m apart and at rest), then the docking, flown by the other half, which has the RCS, following the target
+  as it turned at 0.4 degrees a second: docked on 4.1 units of monopropellant. 16.7 m/s of the engine half's 835 in all, and
+  10,010 s of game time from apart to docked. The first try flew the half with no engine and only RCS (the docking still
+  closed 823 m and docked, on 4.3 units); the second planned a Hohmann transfer, which waited 2.4 days for the phase; the
+  third, with the planner's new rendezvous burning where it stood, took a high orbit four times round, 145 m/s each way.
 * **Aircraft:** a delta-wing jet built from a parts list took off, flew a circuit and landed back on the
   KSC runway on the centreline; the stock Aeris 3A flew from the KSC to the island airfield and landed on
   its 1.15 km strip, stopping 97 m after touchdown and 0.1 m from the centreline. Told to cruise at
   1,000 m toward a 4,800 m mountain range, the jet climbed to 5,083 m by itself and crossed it.
+* **A spaceplane home from high up** (2026-10-20): the stock Aeris 3A took off from the island airfield, climbed out to
+  sea to 11 km, turned for home at 300 m/s, and 30 km from the space centre's runway, still 11 km up, was asked to land.
+  It lost the 10,149 m it could not lose on the way to the approach fix in a descending circle round the fix (251 s, some
+  40 m/s down), flew its final from 10.2 km out at 688 m, and touched down at 82 m/s 1,022 m past the threshold, stopping
+  906 m later 0.8 m from the centreline, at the first attempt. Before that circle was added, from the same start, it flew
+  straight at the fix, came over the runway 8 km up, went round twice and spiralled down for eight minutes, touching down
+  50 m from the centreline.
 * **Rover:** the stock Bug-E Buggy drove 400 m along the runway to within a few metres of its target, then
   to a point on the far side of the Administration building, going round the building and an abandoned
   rover on the way and stopping 2 m from the spot.
